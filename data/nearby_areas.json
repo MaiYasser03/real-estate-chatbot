@@ -1,0 +1,10 @@
+{
+    "mumbai": {
+      "andheri east": ["andheri west", "jogeshwari", "vile parle"],
+      "karjat": ["khopoli", "neral", "badlapur"]
+    },
+    "hyderabad": {
+      "hitech city": ["madhapur", "gachibowli", "kondapur"]
+    }
+  }
+  

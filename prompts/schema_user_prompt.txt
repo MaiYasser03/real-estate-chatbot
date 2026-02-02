@@ -1,0 +1,7 @@
+Current search schema:
+{schema}
+
+User message:
+"{message}"
+
+Update the schema following the system instructions.
